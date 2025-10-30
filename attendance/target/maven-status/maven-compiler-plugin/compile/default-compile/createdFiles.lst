@@ -1,0 +1,5 @@
+com\attendance\model\Student.class
+com\attendance\util\HibernateUtil.class
+com\attendance\App.class
+com\attendance\model\Attendance.class
+com\attendance\model\Course.class
